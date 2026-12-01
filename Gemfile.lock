@@ -151,7 +151,7 @@ GEM
       net-pop
       net-smtp
     marcel (1.0.2)
-    matrix (0.4.2)
+    matrix (0.4.3)
     mini_mime (1.1.5)
     mini_portile2 (2.8.5)
     minitest (5.20.0)
@@ -188,8 +188,6 @@ GEM
       racc
     pdf-core (0.9.0)
     pg (1.5.4)
-    prawn-table (0.2.2)
-      prawn (>= 1.3.0, < 3.0.0)
     psych (5.1.1.1)
       stringio
     public_suffix (5.0.4)
@@ -237,9 +235,7 @@ GEM
     rake (13.1.0)
     rdoc (6.6.1)
       psych (>= 4.0.0)
-    receipts (2.2.0)
-      prawn (>= 1.3.0, < 3.0.0)
-      prawn-table (~> 0.2.1)
+    receipts (3.0.1)
     regexp_parser (2.8.3)
     reline (0.4.1)
       io-console (~> 0.5)
@@ -291,7 +287,8 @@ GEM
     stripe (10.2.0)
     thor (1.3.0)
     timeout (0.4.1)
-    ttfunk (1.7.0)
+    ttfunk (1.8.0)
+      bigdecimal (~> 3.1)
     turbo-rails (1.5.0)
       actionpack (>= 6.0.0)
       activejob (>= 6.0.0)
